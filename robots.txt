@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delby-ai.github.io/product-134480/sitemap.xml
